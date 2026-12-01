@@ -1,174 +1,119 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="description" content="Natcha Jengjirapas personal website">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Natcha Jengjirapas: M.Sc. Computer Science student at ETH Zürich working on humanoid robots, reinforcement learning and imitation learning.">
   <title>Natcha Jengjirapas</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="images/profile-face.png">
+  <script>
+    // Light by default; apply a saved choice before the page paints, to avoid a flash.
+    (function () {
+      document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'light');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link rel="icon" type="image/png" href="images/profile.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <div class="section">
-    <div class="row" id="intro-row">
-      <div class="image" id="profile-photo">
-        <img src="images/profile.png" alt="Profile photo">
+<div class="topbar">
+  <div class="topbar-inner">
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
+      <i class="fas fa-moon"></i><i class="fas fa-sun"></i>
+    </button>
+  </div>
+</div>
+<div class="wrap">
+  <div class="card hero">
+    <div>
+      <h1>Natcha Jengjirapas</h1>
+      <div class="socials">
+        <a href="mailto:njengjirapas@ethz.ch" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/rew35860" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/njengjir" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
       </div>
+      <p>Hi! I’m Natcha Jengjirapas (<span lang="th">ณัชชา จึงจิรภาส</span>), a master’s student in <a href="https://ethz.ch" target="_blank">Computer Science at ETH Zürich</a>, specializing in Machine Intelligence with a minor in Data Management. Before ETH, I earned my B.S. in Computer Science from the University of California, Irvine and worked as an iOS software engineer.</p>
+      <p>I’m interested in how humanoid robots can learn physical skills from the way people move and interact with everyday objects.</p>
+      <p>I am open to collaboration opportunities. Please <a href="mailto:njengjirapas@ethz.ch">reach out</a>!</p>
+      <div class="interests">
+        <h3>Research Interests</h3>
+        <div class="chips">
+          <span>Reinforcement Learning</span><span>Generative Models</span><span>Robotics</span>
+          <span>Imitation Learning</span><span>Humanoid Control</span><span>Motion Generation</span><span>Embodied AI</span>
+        </div>
+      </div>
+    </div>
+    <img src="images/profile-face.png" alt="Natcha Jengjirapas">
+  </div>
 
-      <div class="content">
-        <h1>Natcha Jengjirapas</h1>
-
-        <p>
-          Hi! I am Natcha Jengjirapas. I am currently a Master's student in
-          <a href="https://ethz.ch" target="_blank">Computer Science at ETH Zürich</a>,
-          specializing in Machine Intelligence with a minor in Data Management.
-          Before ETH Zürich, I completed my B.S. in Computer Science at the
-          University of California, Irvine, with a specialization in Information.
-        </p>
-
-        <p>
-          My interests lie at the intersection of reinforcement learning, generative models,
-          and robotics. I am especially interested in embodied intelligence, humanoid control,
-          imitation learning, and motion generation under real-world physical constraints.
-        </p>
-
-        <p>
-          I am currently building my research portfolio and hope to contribute to work that
-          leads to publications in robotics and machine learning.
-        </p>
-
-        <p class="icon-links">
-          <a href="mailto:njengjirapas@ethz.ch" title="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
-
-          <a href="https://github.com/rew35860" target="_blank" title="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-
-          <a href="https://linkedin.com/in/njengjir" target="_blank" title="LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
-
-          <a href="CV_NatchaJenjirapas.pdf" target="_blank" title="CV">
-            <i class="fas fa-file-pdf"></i>
-          </a>
-        </p>
+  <div class="two">
+    <div class="card">
+      <h2>News</h2>
+      <div class="timeline">
+      <div class="news-item"><span class="date">2026-03</span><p>🏆 Won 1st Place at ETH Robotics Club HACK 2026 for a humanoid manipulation project.</p></div>
+      <div class="news-item"><span class="date">2025-12</span><p>Completed a semester project on reproducibility in RL-based ramp metering at ETH Zürich.</p></div>
       </div>
     </div>
   </div>
 
-  <div class="section">
-    <div class="title"><span>News</span></div>
-    <div class="row">
-      <div class="content full">
-        <div class="news_item">
-          <span class="news-date">Mar 2026:</span>
-          <span class="news-text">Won 1st Place at ETH Robotics Club HACK 2026 for a humanoid manipulation project.</span>
-        </div>
-
-        <div class="news_item">
-          <span class="news-date">Dec 2025:</span>
-          <span class="news-text">Completed a semester project on reproducibility in RL-based ramp metering at ETH Zürich.</span>
-        </div>
+  <h2 class="projects-head">Projects</h2>
+  <div class="grid">
+    <div class="proj">
+      <img src="images/g1-project.gif" alt="G1 humanoid project">
+      <div class="body">
+        <span class="badge">🏆 1st Place</span>
+        <div class="meta">ETH Robotics Club HACK · 2026</div>
+        <h3>Imitation Learning for Humanoid Robot G1 Manipulation</h3>
+        <p>Humanoid manipulation pipeline with teleoperation, LeRobot, and ACT in 48 hours, plus NVIDIA GR00T Whole-Body Control for locomotion.</p>
+        <div class="links"><a class="btn" href="https://github.com/rew35860/ethrc_hack26" target="_blank"><i class="fab fa-github"></i> Code</a></div>
       </div>
     </div>
-  </div>
-
-  <div class="section">
-    <div class="title"><span>Research Interests</span></div>
-    <div class="row">
-      <div class="content full">
-        <p>
-          Reinforcement Learning, Generative Models, Robotics, Imitation Learning,
-          Humanoid Control, Motion Generation, Embodied AI.
-        </p>
+    <div class="proj">
+      <img src="images/panda-project.gif" alt="Franka Panda project">
+      <div class="body">
+        <div class="meta">Personal Project · 2026</div>
+        <h3>High-Frequency Trajectory Tracking for Franka Emika Panda</h3>
+        <p>RL pipeline in MuJoCo using PPO for figure-8 trajectory tracking with a 7-DoF Franka arm.</p>
+        <div class="links"><a class="btn" href="https://github.com/rew35860/RobotArm_RL" target="_blank"><i class="fab fa-github"></i> Code</a></div>
       </div>
     </div>
-  </div>
-
-  <div class="section">
-    <div class="title"><span>Projects</span></div>
-    <div class="row row_paper">
-      <div class="image">
-        <img src="images/g1-project.gif" alt="G1 project">
-      </div>
-
-      <div class="content paper">
-        <div class="paper-title">
-          <a href="https://github.com/rew35860/ethrc_hack26">Imitation Learning for Humanoid Robot G1 Manipulation</a>
-        </div>
-
-        <div class="conference">
-          ETH Robotics Club HACK, 2026 <span class="award">🏆 Won 1st Place</span>
-        </div>
-
-        <div class="authors">
-          Built a humanoid manipulation pipeline using teleoperation, LeRobot, and ACT under a
-          48-hour hackathon constraint, while adapting NVIDIA GR00T Whole-Body Control for locomotion.
-        </div>
-
+    <div class="proj">
+      <img src="images/ramp-metering.png" alt="Ramp metering project">
+      <div class="body">
+        <div class="meta">Semester Project, ETH Zürich · 2025</div>
+        <h3>Reproducibility Study of RL-Based Ramp Metering</h3>
+        <p>ACTM and METANET simulators from scratch; evaluated Q-learning, MPC, and actor-critic methods for traffic control.</p>
         <div class="links">
-          <!-- <a href="projects.html#g1" data-type="Project page">Project page</a> -->
-          <a href="https://github.com/rew35860/ethrc_hack26" data-type="Code" target="_blank">Code</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="row row_paper">
-      <div class="image">
-        <img src="images/panda-project.gif" alt="Panda project">
-      </div>
-
-      <div class="content paper">
-        <div class="paper-title">
-          <a href="https://github.com/rew35860/RobotArm_RL">High-Frequency Trajectory Tracking for Franka Emika Panda</a>
-        </div>
-
-        <div class="conference">
-          Personal Project, 2026
-        </div>
-
-        <div class="authors">
-          Developed an RL pipeline in MuJoCo using PPO for figure-8 trajectory tracking with a 7-DoF Franka arm.
-        </div>
-
-        <div class="links">
-          <!-- <a href="projects.html#panda" data-type="Project page">Project page</a> -->
-          <a href="https://github.com/rew35860/RobotArm_RL" data-type="Code" target="_blank">Code</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="row row_paper">
-      <div class="image">
-        <img src="images/ramp-metering.png" alt="Ramp metering project">
-      </div>
-
-      <div class="content paper">
-        <div class="paper-title">
-          <a href="https://github.com/DerKevinRiehl/replication_ramp_metering_rl_2017_luetal/">Reproducibility Study of RL-Based Ramp Metering</a>
-        </div>
-
-        <div class="conference">
-          Semester Project at ETH Zürich, 2025
-        </div>
-
-        <div class="authors">
-          Implemented ACTM and METANET simulators from scratch and evaluated Q-learning, MPC,
-          and actor-critic methods for traffic control reproducibility.
-        </div>
-
-        <div class="links">
-          <a href="https://github.com/DerKevinRiehl/replication_ramp_metering_rl_2017_luetal/" data-type="Code" target="_blank">Code 1</a>
-          <a href="https://github.com/DerKevinRiehl/replication_ramp_metering_rl_2016_luetal/" data-type="Code" target="_blank">Code 2</a>
+          <a class="btn" href="https://github.com/DerKevinRiehl/replication_ramp_metering_rl_2017_luetal/" target="_blank"><i class="fab fa-github"></i> Code 1</a>
+          <a class="btn" href="https://github.com/DerKevinRiehl/replication_ramp_metering_rl_2016_luetal/" target="_blank"><i class="fab fa-github"></i> Code 2</a>
         </div>
       </div>
     </div>
   </div>
 
-  <footer></footer>
+  <footer>© 2026 Natcha Jengjirapas</footer>
+</div>
+<img class="peek-cat" src="images/cat-peek.png" alt="">
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById('theme-toggle');
+    function label() {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+      btn.title = 'Switch to ' + next + ' mode';
+    }
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      label();
+    });
+    label();
+  })();
+</script>
 </body>
 </html>
