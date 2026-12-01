@@ -74,13 +74,21 @@ h2 { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 16p
 .chips span { font-size: 12.5px; font-weight: 500; padding: 3px 10px; line-height: 1.6; background: var(--accent-soft); color: var(--chip-text); border-radius: 999px; }
 
 .projects-head { margin: 0 0 20px 4px; }
+.proj .advisors { font-size: 13px; margin: 0 0 14px; }
 .grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+/* every project card gets the same height (the tallest card sets it) */
+@media (min-width: 621px) { .grid { grid-auto-rows: 1fr; } }
 .proj { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; display: flex; flex-direction: row; }
-.proj img { width: 280px; flex-shrink: 0; aspect-ratio: 16 / 10; align-self: stretch; object-fit: cover; display: block; background: var(--accent-soft); }
-.proj .body { padding: 22px 26px; display: flex; flex-direction: column; flex: 1; }
+.proj img, .proj video { width: 280px; flex-shrink: 0; aspect-ratio: 16 / 10; align-self: stretch; object-fit: cover; display: block; background: var(--accent-soft); }
+.proj .body { padding: 22px 26px; display: flex; flex-direction: column; justify-content: center; flex: 1; }
+/* thesis card has less text, so give its lines more breathing room */
+.proj .body.roomy .meta { margin-bottom: 12px; }
+.proj .body.roomy h3 { font-size: 18px; margin-bottom: 16px; }
+.proj .body.roomy .advisors { margin-bottom: 22px; }
 .proj .meta { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
 .proj h3 { font-size: 17px; font-weight: 700; line-height: 1.35; margin: 0 0 10px; }
 .proj p { font-size: 14.5px; color: var(--muted); margin: 0 0 14px; }
+.proj .meta .badge { font-family: "Inter", system-ui, sans-serif; margin: 0 0 0 8px; vertical-align: 1px; }
 .badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--badge-text); background: var(--badge-bg); padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; align-self: flex-start; }
 .proj .links { display: flex; gap: 8px; flex-wrap: wrap; }
 
@@ -91,7 +99,7 @@ footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 4
   .hero img { margin: 0 auto; width: 220px; height: 220px; order: -1; }
   .socials, .chips { justify-content: center; }
   .proj { flex-direction: column; }
-  .proj img { width: 100%; }
+  .proj img, .proj video { width: 100%; }
   h1 { font-size: 32px; }
 }
 /* small cat tucked into the bottom-right corner of the page */
